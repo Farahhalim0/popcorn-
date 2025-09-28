@@ -1,0 +1,463 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    background-color: #000000;
+}
+
+/* EL navbar ----------------------------------------------------------------------------------------------- */
+
+.navs .logo {
+    display: inline-block;
+    text-align: left;
+}
+
+.navs .logo .logo-container {
+    position: absolute;
+    z-index: 1;
+    left: 5px;
+    top: 44%;
+    transform: translateY(-50%);
+    width: 50px;
+}
+
+.navs {
+    display: flex;
+    padding: 1% 6%;
+    justify-content: space-between;
+    background-color: #252525;
+    position: relative;
+}
+
+.navs ul li {
+    display: inline-block;
+    padding-inline: 15px;
+    list-style: none;
+}
+
+.navs ul li a {
+    text-decoration: none;
+    font-family: "Abhaya Libre";
+    color: #F5EDED;
+    font-size: 20px;
+    font-weight: 400;
+
+}
+
+.navs ul li ::after {
+    content: "";
+    width: 0%;
+    height: 2px;
+    background-color: #F5EDED;
+    display: block;
+    margin: auto;
+    transition: 0.5s;
+}
+
+.navs ul li:hover ::after {
+    width: 100%;
+}
+
+.navs .logo a {
+    text-decoration: none;
+    font-family: "rancho";
+    color: #D72323;
+    font-size: 40px;
+    position: absolute;
+    top: 0;
+    cursor: pointer;
+}
+/* EL poster ----------------------------------------------------------------------------------------------- */
+
+.main {
+    position: relative;
+    font-family: "inter";
+    height: 100vh;
+    width: 1400px;
+    width: auto;
+    background-image: linear-gradient(to right, black, rgba(255, 255, 255, 0)), url(../imgs/download.jpg);
+    background-position: center;
+    background-repeat: no-repeat;
+    background-size: cover;
+    color: white;
+    padding: 20px 63px;
+}
+
+.title img {
+    margin-top: 10px;
+    position: relative;
+    top: 20px;
+    right: 25px;
+    height: 125px;
+    width: auto;
+    padding: 4px;
+}
+
+.mainp h3 {
+    margin-bottom: 25px;
+    margin-top: 55px;
+    font-size: 25px;
+}
+
+.mainp p {
+    font-size: 15px;
+}
+
+.summary {
+    width: 430px;
+}
+
+.crew {
+    margin-top: 45px;
+}
+
+span {
+    color: rgb(215, 35, 35);
+}
+
+.btn {
+    font-family: "rancho";
+    font-size: 28px;
+    position: relative;
+    top: 95px;
+    transition: 0.3s ease;
+}
+
+#btn1 {
+    position: relative;
+    margin-right: 35px;
+    border-radius: 3px;
+    text-decoration: none;
+    padding: 10px 24px;
+    color: white;
+    background: linear-gradient(to right, #D72323, #711212);
+    transition: 0.8s ease;
+}
+
+#btn1 i {
+    position: absolute;
+    top: 13px;
+    font-size: 27px;
+}
+
+#btn2 {
+    position: relative;
+    border-radius: 3px;
+    text-decoration: none;
+    padding: 10px 24px;
+    color: white;
+    background: linear-gradient(to right, #e2e2e2c7, #7e7d7dc7);
+    transition: 0.8s ease;
+}
+
+#btn2 i {
+    position: absolute;
+    top: 13px;
+    font-size: 27px;
+}
+
+#btn1 i,
+#btn2 i {
+    visibility: hidden;
+}
+
+#btn1:hover i {
+    visibility: visible;
+}
+
+#btn2:hover i {
+    visibility: visible;
+}
+
+.btm {
+    transition: 0.3s ease;
+}
+
+#btn1:hover .btm {
+    margin-left: 30px;
+}
+
+#btn2:hover .btm {
+    margin-left: 30px;
+}
+
+/* Recommendation ----------------------------------------------------------------------------------------------- */
+
+h2 {
+    text-transform: capitalize;
+}
+
+.first {
+    color: #F5EDED;
+    font-family: "rancho";
+    text-align: center;
+    font-size: 37px;
+    margin-top: 50px;
+    position: relative;
+}
+
+.recTitle {
+    position: relative;
+}
+
+.before {
+    position: absolute;
+    top: 50%;
+    border: none;
+    background-color: white;
+    width: 35%;
+    height: 1px;
+}
+
+.after {
+    position: absolute;
+    top: 50%;
+    right: 0;
+    border: none;
+    background-color: white;
+    width: 35%;
+    height: 1px;
+}
+
+.name {
+    text-align: center;
+    color: #F5EDED;
+    font-size: 23px;
+    padding-bottom: 20px;
+
+}
+
+.more {
+    color: #D72323;
+}
+
+.View {
+    color: #D72323;
+    font-size: 20px;
+    text-align: center;
+}
+.View:hover{
+    color: #F5EDED;
+}
+.parent {
+    display: flex;
+    justify-content: center;
+    margin-top: 80px;
+    margin-inline: 60px;
+}
+
+.child {
+    scroll-snap-align: start;
+    font-family: "Abhaya Libre";
+    background-color: #252525;
+    min-width: 220px;
+    height: 380px;
+    text-align: center;
+    margin: 0% 4%;
+    padding: 4px;
+}
+
+.child img {
+    height: 280px;
+    width: 100%;
+}
+.navs .fas {
+    display: none;
+}
+
+body .fas {
+    display: none;
+}
+
+
+/* -- responsive --------------------------------------------------------------------------------------- */
+
+
+@media (max-width:700px) {
+    .main{
+        position: relative;
+        height: 70vh;
+       
+    }
+    .child{
+        margin-bottom: 40px;
+    }
+    .parent{
+        display: flex;
+        flex-wrap: wrap;
+        justify-content: center;
+    }
+    .recTitle h1 {
+        margin-top: 100px;
+        font-size: 40px;
+    }
+
+    .after,
+    .before {
+        width: 25%;
+    }
+
+    .title{
+    display: flex;
+    justify-content: center;
+    position: relative;
+    left: 708px;
+    top: -16px;
+    }
+
+    .title img {
+        position: absolute;
+        top: 270px;
+        right: 48px;
+    }
+
+    .mainp {
+        display: flex;
+        justify-content: center;
+        position: relative;
+        height: 70vh;
+    }
+
+    .btn {
+        right: 250px;
+        top: 395px;
+        min-width: 370px;
+    }
+
+    .summary {
+        position: relative;
+        top: 412px;
+        right: -170px;
+        text-align: left;
+        min-width: 230px;
+    }
+
+    .summary h3 {
+        font-size: 27px;
+    }
+
+    .summary p {
+        font-size: 13px;
+    }
+
+    .summary::after {
+        content: "";
+        display: block;
+        height: 138px;
+        width: 1px;
+        margin-top: 10px;
+        background-color: #F5EDED;
+        position: absolute;
+        right: -40px;
+        top: 20%;
+    }
+
+    .crew{
+        position: relative;
+        top: 486px;
+        right: -227px;
+        text-align: left;
+        min-width: 295px;
+        line-height: 1.3;
+    }
+
+    .crew p{
+        font-size: 15px;
+    }
+
+    .details {
+   
+        height: 50vh;
+    }
+
+    .recTitle h1 {
+        font-size: 40px;
+    }
+
+    .after,
+    .before {
+        width: 27%;
+    }
+    .navs .logo .logo-container {
+        display: none;
+    }
+
+    .navs .logo a {
+        display: block;
+        font-size: 35px;
+    }
+
+    .navs {
+
+        position: absolute;
+        background: #252525;
+        top: 0;
+        right: -215px;
+        height: 100vh;
+        width: 210px;
+        text-align: left;
+        z-index: 2;
+        transition: 1s;
+        padding-left: 20px;
+        padding-right: 68px;
+    }
+
+    .navi {
+        margin-top: 70px;
+    }
+
+    .navs ul li {
+        margin-top: 10px;
+    }
+
+    .navs ul li a {
+        font-size: 20px;
+    }
+
+    .navs ul li::after {
+        content: '';
+        width: 0%;
+        height: 2px;
+        background-color: #F5EDED;
+        display: block;
+        margin: auto;
+        transition: 0.5s;
+
+    }
+
+    .navs ul li:hover::after {
+        width: 100%;
+    }
+
+    .navs .fas {
+        color: antiquewhite;
+        display: block;
+        font-size: 18px;
+        margin: 10px;
+       
+        cursor: pointer;
+        text-align: left;
+
+
+    }
+
+    .main .fas {
+        color: #F5EDED;
+        display: block;
+        position: absolute;
+        font-weight: bolder;
+        right: 0;
+        top: 0;
+        font-size: 22px;
+        margin-right: 28px;
+        margin-top: 10px;
+        cursor: pointer;
+        text-align: left;
+
+
+    }
+    
+}

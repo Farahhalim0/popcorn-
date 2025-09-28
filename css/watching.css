@@ -1,0 +1,315 @@
+* {
+    padding: 0;
+    margin: 0;
+}
+
+body {
+    background-color: #000000;
+}
+
+.navs .logo {
+    display: inline-block;
+    text-align: left;
+}
+
+.navs .logo .logo-container {
+    position: absolute;
+    z-index: 1;
+    left: 5px;
+    top: 44%;
+    transform: translateY(-50%);
+    width: 50px;
+}
+
+.navs {
+    display: flex;
+    padding: 1% 6%;
+    justify-content: space-between;
+    background-color: #252525;
+    position: relative;
+}
+
+.navs ul li {
+    display: inline-block;
+    padding-inline: 15px;
+    list-style: none;
+}
+
+.navs ul li a {
+    text-decoration: none;
+    font-family: "Abhaya Libre";
+    color: #F5EDED;
+    font-size: 20px;
+    font-weight: 400;
+
+}
+
+.navs ul li ::after {
+    content: "";
+    width: 0%;
+    height: 2px;
+    background-color: #F5EDED;
+    display: block;
+    margin: auto;
+    transition: 0.5s;
+}
+
+.navs ul li:hover ::after {
+    width: 100%;
+}
+
+.navs .logo a {
+    text-decoration: none;
+    font-family: "rancho";
+    color: #D72323;
+    font-size: 40px;
+    position: absolute;
+    top: 0;
+    cursor: pointer;
+}
+
+.screen {
+    text-align: center;
+    margin-top: 100px;
+
+}
+
+.screen iframe {
+    width: 860px;
+    height: 415px;
+}
+
+.maintext h1 {
+    font-family: "rancho";
+    font-size: 45px;
+    color: #F5EDED;
+    text-align: center;
+    padding-top: 100px;
+    font-weight: lighter;
+}
+
+.movie_n h1 {
+    color: #F5EDED;
+    font-family: "Abhaya Libre";
+    font-size: 40px;
+    text-align: left;
+    margin-left: 150px;
+    margin-top: 20px;
+}
+
+.view_more h1 {
+    font-family: "rancho";
+    font-size: 45px;
+    color: #F5EDED;
+    text-align: center;
+    padding-top: 100px;
+    font-weight: lighter;
+    position: relative;
+}
+
+.view_more h1::before {
+    content: "";
+    display: block;
+    width: 480px;
+    height: 2px;
+    margin-top: 90px;
+    background-color: #F5EDED;
+    position: absolute;
+    left: 0;
+    top: 25%;
+}
+
+.view_more h1::after {
+    content: "";
+    display: block;
+    width: 480px;
+    height: 2px;
+    margin-top: 90px;
+    background-color: #F5EDED;
+    position: absolute;
+    right: 0;
+    top: 25%;
+}
+
+.view_more .row {
+    display: flex;
+    justify-content: center;
+}
+
+.view_more .row .card {
+    width: 230px;
+    height: 380px;
+    padding: 4px;
+    background-color: #191919;
+    margin: 70px 30px;
+    font-family: "Abhaya Libre";
+    display: inline-block;
+    text-align: center;
+
+}
+
+.view_more .row .card img {
+    height: 280px;
+    width: 100%;
+}
+
+.view_more .row .card h4 {
+    text-align: center;
+    color: #F5EDED;
+    font-size: 30px;
+    padding-bottom: 10px;
+}
+
+.view_more .row .card a {
+    color: #D72323;
+    font-size: 30px;
+}
+
+.view_more .row .card a:hover {
+    color: #F5EDED;
+}
+
+.navs .fas {
+    display: none;
+}
+
+@media (max-width:700px) {
+    .view_more .row .card {
+        width: 150px;
+        height: 286px;
+        padding: 4px;
+        margin: 70px 10px;
+    }
+    
+    .view_more .row .card img {
+        height: 200px;
+        width: 100%;
+        margin-bottom: 10px;
+    }
+    
+    .view_more .row .card h4 {
+        font-size: 20px;
+    }
+    
+    .view_more .row .card a {
+        font-size: 20px;
+    }
+   
+
+    .screen {
+        margin-top: 50px;
+
+    }
+
+    .screen iframe {
+
+        width: 460px;
+        height: 215px;
+    }
+
+    .maintext h1 {
+
+        font-size: 30px;
+        padding-top: 30px;
+        font-weight: lighter;
+    }
+
+    .movie_n h1 {
+
+        font-size: 25px;
+        text-align: left;
+        margin-left: 120px;
+        margin-top: 20px;
+    }
+
+    .view_more h1 {
+        font-size: 33px;
+        padding-top: 50px;
+    }
+
+    .view_more h1::before {
+        width: 280px;
+        height: 2px;
+        margin-top: 45px;
+        top: 25%;
+    }
+
+    .view_more h1::after {
+        width: 280px;
+        height: 2px;
+        margin-top: 45px;
+        top: 25%;
+    }
+       /* navbar */
+       .navs .logo .logo-container {
+        display: none;
+    }
+       .navs .logo a {
+        display: block;
+        font-size: 35px;
+    }
+    
+    .navs {
+        
+        position: absolute;
+        background: #252525;
+        top: 0;
+        right: -200px;
+        height: 100vh;
+        width: 130px;
+        text-align: left;
+        z-index: 2;
+        transition: 1s;
+        padding-left: 20px;
+        padding-right: 68px;
+    }
+
+    .navi {
+        margin-top: 70px;
+    }
+
+    .navs ul li  {
+        margin-top: 10px;
+    }
+    .navs ul li a {
+        font-size: 20px;
+    }
+
+    .navs ul li::after {
+        content: '';
+        width: 0%;
+        height: 2px;
+        background-color: #F5EDED;
+        display: block;
+        margin: auto;
+        transition: 0.5s;
+
+    }
+
+    .navs ul li:hover::after {
+        width: 100%;
+    }
+
+    .navs .fas {
+        color: antiquewhite;
+        display: block;
+        font-size: 18px;
+        margin: 10px;
+        cursor: pointer;
+        text-align: right;
+
+
+    }
+
+    body .fas {
+        color: #F5EDED;
+        display: block;
+        font-size: 22px;
+        margin-right: 63px;
+        margin-top: 10px;
+        cursor: pointer;
+        text-align: right;
+
+
+    }
+}

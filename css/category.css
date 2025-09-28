@@ -1,0 +1,175 @@
+*{
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+    
+}
+body{
+    background-color: #000000;
+}
+.nav .logo {
+    display: inline-block;
+    text-align: left;
+}
+
+.nav .logo .logo-container {
+    position: absolute;
+    z-index: 1;
+    left: 0;
+    top: 50%;
+    transform: translateY(-50%);
+    width: 100px;
+}
+
+.nav {
+    display: flex;
+    padding: 2% 6%;
+    justify-content: space-between;
+    background-color: #252525;
+    position: relative;
+    margin-bottom: 0px;
+}
+
+.nav ul li {
+    display: inline-block;
+    padding-inline: 15px;
+    list-style: none;
+}
+
+.nav ul li a {
+    text-decoration: none;
+    font-family: "Abhaya Libre";
+    color: #F5EDED;
+    font-size: 25px;
+    font-weight: 400;
+
+}
+
+.nav .logo a {
+    text-decoration: none;
+    font-family: "rancho";
+    color: #D72323;
+    font-size: 45px;
+    position: absolute;
+    top: 15px;
+    cursor: pointer;
+}
+.rancho-regular {
+    font-family: "Rancho", cursive;
+    font-weight: 400;
+    font-style: normal;
+  }
+  
+    
+    .line{
+    color: #D72323;
+    }
+    .first{
+        background-color: black;
+    color: #F5EDED;
+    font-family: "rancho";
+    text-align: center;
+    font-size: 40px;
+    margin-top: 50px;
+    position: relative;
+    }
+
+    .first ::before{
+    
+    content: "";
+    display: block;
+    width: 650px;
+    height: 2px;
+    margin-top: 10px;
+    background-color: #F5EDED;
+    position: absolute;
+    left: 0;
+    top: 20%;
+    
+    }
+    .first ::after{
+    
+    content: "";
+    display: block;
+    width: 650px;
+    height: 2px;
+    margin-top: 10px;
+    background-color: #F5EDED;
+    position: absolute;
+    right: 0;
+    top: 20%;
+    
+    }
+    
+    
+    .name{
+        text-align: center;
+        color: #F5EDED;
+        font-size: 23px;
+        padding-bottom: 20px;
+        
+    }
+    .more{
+        color: #D72323;
+    }
+    .view{
+        color: #D72323;
+        font-size: 20px;
+        text-align: center;
+    }
+    .parent{
+        display: flex;
+        justify-content: center;
+        margin-top: 80px;
+        background-color: black;
+    }
+    .child{
+        font-family: "Abhaya Libre";
+     background-color: #252525;
+     width: 230px;
+     height: 380px;
+     text-align: center;
+     margin: 0% 2% ;
+    }
+    .child img{
+        height: 280px;
+        width: 100%;
+    }  
+    .body{
+        background-color: black;
+    }
+        .red{
+        background-color: black;
+    color: #F5EDED;
+    font-family: "rancho";
+    text-align: center;
+    font-size: 40px;
+    margin-top: 50px;
+    position: relative;
+    }
+    .red ::before{
+    
+        content: "";
+        display: block;
+        width: 650px;
+        height: 2px;
+        margin-top: 10px;
+        background-color: #D72323;
+        position: absolute;
+        left: 0;
+        top: 20%;
+        
+        }
+        .red ::after{
+        
+        content: "";
+        display: block;
+        width: 650px;
+        height: 2px;
+        margin-top: 10px;
+        background-color: #D72323;
+        position: absolute;
+        right: 0;
+        top: 20%;
+        
+        }
